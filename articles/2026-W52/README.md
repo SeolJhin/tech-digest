@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | [Big Ideas 2027: Part 1](01-a16z-big-ideas-2027.md) | 투자 전망, 에이전트, 하드웨어, 바이오 | 전문 |
 | [Go vs Rust: What happens under the hood](02-planetscale-go-vs-rust.md) | 프로그래밍 언어, 성능 | 전문 |
-| [Recalculating How We Use WebAssembly](03-recalculating-webassembly.md) | WebAssembly, 샌드박스 | 전문 |
+| [WebAssembly를 다시 검토할 때가 됐다는 글](03-recalculating-webassembly.md) | WebAssembly, 샌드박스 | 전문, 저자, 인용 자료 |
 | [First Steps on a New Server](04-first-steps-new-server.md) | 셀프 호스팅, 리눅스 서버 | 전문 |
 | [Grafana Labs, 관측용 오픈 웨이트 모델과 판정 모델 발표](05-grafana-o11y-gavel.md) | 관측, 특화 모델, 에이전트 평가 | 전문 |
 | [GPUI Has Its Own Repository](06-zed-gpui-repository.md) | 데스크톱 앱, Rust, UI 프레임워크 | 전문 |
